@@ -436,7 +436,7 @@ def page_login(error: str = "", theme: str = "") -> str:
 <style>{CSS}</style></head><body><div class="login"><form class="box" method="post" action="{BASE}/login">
 <h1>Bazaar Calendar</h1><p>Planner bazaar. Masuk dengan NIK dan PIN.</p>
 <input name="nik" placeholder="NIK" autocomplete="username" required>
-<input name="pin" type="password" placeholder="PIN" autocomplete="current-password" required>
+<input name="pin" type="password" placeholder="Password" autocomplete="current-password" required>
 <button type="submit">Masuk</button>{err}</form></div></body></html>"""
 
 
