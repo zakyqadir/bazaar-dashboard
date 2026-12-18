@@ -25,3 +25,5 @@ Login: SSO portal (`/bazaar/sso`) + fallback NIK/PIN. Tema ikut cookie `ph_theme
 - Query app asli memakai **INNER JOIN** `bazaar_location`; event tanpa lokasi tidak pernah tampil.
 - `week_number`/tanggal bazaar berupa `date`, bukan timestamp; window dihitung terhadap `start_date`/`end_date`.
 - App harus dijalankan dengan `bazaar-calendar/.venv/Scripts/python.exe` (psycopg), bukan python global.
+
+| FEAT-004 | SSO kuki bersama: bootstrap /login + terbit login/cp/sso + sapu logout (mds_sso.py). | Done (18 Des 2026) | e2e 8198 PASS |
